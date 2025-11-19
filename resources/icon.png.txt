@@ -1,0 +1,11 @@
+Icon Placeholder
+
+For production use, replace this file with:
+- icon.png (256x256 or larger PNG image)
+- icon.ico (Windows icon file, multiple sizes: 16x16, 32x32, 48x48, 256x256)
+
+You can create these using online tools like:
+- https://www.favicon-generator.org/
+- https://convertico.com/
+
+Recommended: Use a chess-themed icon (chess pieces, board, or crown)
